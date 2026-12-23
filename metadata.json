@@ -1,0 +1,6 @@
+{
+  "name": "Boutique Kora",
+  "description": "Vitrine produits en FCFA avec panier, gestion du catalogue et commande directe sur WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

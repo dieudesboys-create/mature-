@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Boutique Kora</string>
+    <string name="tab_shop">Boutique</string>
+    <string name="tab_cart">Panier</string>
+    <string name="tab_manage">Ma boutique</string>
+    <string name="whatsapp_order">Commander sur WhatsApp</string>
+    <string name="whatsapp_send_order">Envoyer la commande sur WhatsApp</string>
+    <string name="add_to_cart">Ajouter au panier</string>
+    <string name="search_hint">Rechercher un produit…</string>
+    <string name="empty_cart_title">Votre panier est vide</string>
+    <string name="empty_cart_subtitle">Ajoutez vos coups de cœur pour passer commande facilement sur WhatsApp.</string>
+    <string name="discover_products">Découvrir le catalogue</string>
+    <string name="empty_catalog_title">Aucun produit trouvé</string>
+    <string name="empty_catalog_subtitle">Essayez une autre recherche ou changez de catégorie.</string>
+    <string name="cd_whatsapp_button">Contacter sur WhatsApp</string>
+    <string name="cd_add_to_cart">Ajouter au panier</string>
+    <string name="cd_decrease_qty">Diminuer la quantité</string>
+    <string name="cd_increase_qty">Augmenter la quantité</string>
+    <string name="cd_remove_item">Retirer du panier</string>
+    <string name="cd_close_sheet">Fermer</string>
+    <string name="cd_clear_search">Effacer la recherche</string>
+    <string name="cd_edit_product">Modifier le produit</string>
+    <string name="cd_delete_product">Supprimer le produit</string>
+    <string name="cd_share_catalog">Partager le catalogue</string>
+    <string name="cd_copy_order">Copier le récapitulatif</string>
+    <string name="cd_hero_banner">Vitrine Boutique Kora</string>
+</resources>
